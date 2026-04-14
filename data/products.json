@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ps5-slim",
+    "title": "PlayStation 5 Slim",
+    "monthlyPrice": 49,
+    "durationMonths": 12,
+    "totalPrice": 588,
+    "deposit": 120,
+    "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=1200&q=80",
+    "verifiedOwner": true,
+    "category": "Gaming",
+    "description": "Next-gen console with ultra-fast SSD and dual sense controller included."
+  },
+  {
+    "id": "iphone-15-pro",
+    "title": "iPhone 15 Pro",
+    "monthlyPrice": 59,
+    "durationMonths": 18,
+    "totalPrice": 1062,
+    "deposit": 150,
+    "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=1200&q=80",
+    "verifiedOwner": true,
+    "category": "Mobile",
+    "description": "Titanium iPhone with pro camera and battery health checked before delivery."
+  },
+  {
+    "id": "macbook-air-m3",
+    "title": "MacBook Air M3",
+    "monthlyPrice": 79,
+    "durationMonths": 18,
+    "totalPrice": 1422,
+    "deposit": 220,
+    "image": "https://images.unsplash.com/photo-1517336714739-489689fd1ca8?auto=format&fit=crop&w=1200&q=80",
+    "verifiedOwner": true,
+    "category": "Laptop",
+    "description": "13-inch MacBook Air M3, perfect for creators, students, and remote workers."
+  },
+  {
+    "id": "vanmoof-ebike",
+    "title": "VanMoof S5 E-bike",
+    "monthlyPrice": 69,
+    "durationMonths": 24,
+    "totalPrice": 1656,
+    "deposit": 200,
+    "image": "https://images.unsplash.com/photo-1571068316344-75bc76f77890?auto=format&fit=crop&w=1200&q=80",
+    "verifiedOwner": false,
+    "category": "Mobility",
+    "description": "Smart electric bike with anti-theft and app lock for urban commuters."
+  }
+]
